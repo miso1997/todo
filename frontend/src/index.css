@@ -1,0 +1,42 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.create-form input {
+  width: 300px;
+  padding: 10px;
+  border: 2px solid blanchedalmond;
+  border-radius: 5px;
+}
+
+.create-form button{
+  padding: 10px;
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+.create-form input:hover{
+  background-color: antiquewhite;
+  border: 2px solid rgb(214, 138, 138);
+  transition: 0.3s ;
+}
+
+.todo-item{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 3px;
+  background-color: aliceblue;
+  padding: 5px;
+  margin-top: 35px;
+  border: 3px solid black;
+  width: 200px;
+}
+
+
+.todo-item button{
+margin-left: 93px;
+}
